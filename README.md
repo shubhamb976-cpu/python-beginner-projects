@@ -25,6 +25,10 @@ A basic desktop text editor built with Python's Tkinter library.
 python Text-Editor/Project1_Text_editor.py
 ```
 
+**Screenshot**
+
+![Text Editor screenshot](Screenshots/text_editor_ss.png)
+
 ---
 
 ### 2. Photo Album Slideshow
@@ -53,6 +57,12 @@ python Photo-Album-Slideshow/Project2_Photo_Album.py
 
 **Note:** This project currently uses local Windows image paths. Update the paths in the code to match the location of your images before running it.
 
+**Screenshots**
+
+![Photo Album screenshot 1](Screenshots/photo_album_ss1.png)
+
+![Photo Album screenshot 2](Screenshots/photo_album_ss2.png)
+
 ---
 
 ### 3. Expense Tracker
@@ -76,6 +86,12 @@ python Mini-Projects/Expense-Tracker/Mini_Project-ExpenseTracker.py
 
 **Note:** Expenses are stored in a list while the program is running; this beginner version does not save them permanently to a file or database.
 
+**Screenshots**
+
+![Expense Tracker screenshot 1](Screenshots/expense_tracker_ss1.png)
+
+![Expense Tracker screenshot 2](Screenshots/expense_tracker_ss2.png)
+
 ---
 
 ### 4. Countdown Timer
@@ -96,6 +112,10 @@ A simple console-based countdown timer.
 ```bash
 python Mini-Projects/Countdown-Timer/MiniProject_CountdownTimer.py
 ```
+
+**Screenshot**
+
+![Countdown Timer screenshot](Screenshots/countdowntimer_project_ss.png)
 
 ---
 
@@ -118,6 +138,13 @@ python-beginner-projects/
 │   └── Project1_Text_editor.py
 ├── Photo-Album-Slideshow/
 │   └── Project2_Photo_Album.py
+├── Screenshots/
+│   ├── text_editor_ss.png
+│   ├── photo_album_ss1.png
+│   ├── photo_album_ss2.png
+│   ├── expense_tracker_ss1.png
+│   ├── expense_tracker_ss2.png
+│   └── countdowntimer_project_ss.png
 └── Mini-Projects/
     ├── Expense-Tracker/
     │   └── Mini_Project-ExpenseTracker.py
