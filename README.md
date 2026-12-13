@@ -2,66 +2,132 @@
 
 Welcome to my Python Beginner Projects repository!
 
-I am learning Python and building practical projects to improve my programming and problem-solving skills. This repository contains some of the projects I have developed during my learning journey.
+I am learning Python and building practical projects to strengthen my programming, logical thinking, and problem-solving skills. This repository contains projects I created while learning Python fundamentals and working on hands-on assignments.
 
 ## Projects
 
 ### 1. Text Editor
+
 **Folder:** `Text-Editor/`
 
-A simple desktop text editor application developed using Python Tkinter.
+A basic desktop text editor built with Python's Tkinter library.
 
-**Features:**
+**Features**
 - Create a new text file.
-- Open existing text files.
+- Open an existing text file.
 - Save text files.
-- Simple graphical user interface.
+- Use a simple graphical user interface.
 
 **Technologies:** Python, Tkinter, pathlib
 
-**How to run:**
+**Run**
 ```bash
-python Project1_Text_editor.py
+python Text-Editor/Project1_Text_editor.py
 ```
 
+---
+
 ### 2. Photo Album Slideshow
+
 **Folder:** `Photo-Album-Slideshow/`
 
-A photo album slideshow application developed using Python Tkinter and Pillow.
+A simple photo slideshow application built with Tkinter and Pillow.
 
-**Features:**
-- Displays a collection of images.
-- Play slideshow using a button.
-- Displays each image for 2 seconds.
-- Resizes images for display.
+**Features**
+- Display a collection of images.
+- Start the slideshow using a button.
+- Show each image for two seconds.
+- Resize images before displaying them.
 
 **Technologies:** Python, Tkinter, Pillow
 
-**Requirements:**
+**Install dependency**
 ```bash
 pip install Pillow
 ```
 
-**How to run:**
+**Run**
 ```bash
-python Project2_Photo_Album.py
+python Photo-Album-Slideshow/Project2_Photo_Album.py
 ```
 
-**Note:** The Photo Album project currently uses local Windows image paths. Update the image paths in the code to match your computer before running it.
+**Note:** This project currently uses local Windows image paths. Update the paths in the code to match the location of your images before running it.
 
-## Skills Practiced
-- Python fundamentals
-- Functions
-- File handling
-- GUI development
-- Working with external libraries
-- Basic application development
+---
+
+### 3. Expense Tracker
+
+**Folder:** `Mini-Projects/Expense-Tracker/`
+
+A console-based expense tracker that lets a user enter expenses and view the recorded expenses and total spending.
+
+**Features**
+- Add an expense with its date, category, description, and amount.
+- View all expenses recorded during the current run.
+- Calculate total spending.
+- Use a menu-driven interface.
+
+**Concepts practiced:** Python input/output, while loops, conditionals, lists, and dictionaries.
+
+**Run**
+```bash
+python Mini-Projects/Expense-Tracker/Mini_Project-ExpenseTracker.py
+```
+
+**Note:** Expenses are stored in a list while the program is running; this beginner version does not save them permanently to a file or database.
+
+---
+
+### 4. Countdown Timer
+
+**Folder:** `Mini-Projects/Countdown-Timer/`
+
+A simple console-based countdown timer.
+
+**Features**
+- Ask the user to enter a countdown value.
+- Print the countdown one number at a time.
+- Wait one second between numbers.
+- Display a completion message.
+
+**Technologies:** Python, time module
+
+**Run**
+```bash
+python Mini-Projects/Countdown-Timer/MiniProject_CountdownTimer.py
+```
+
+---
+
+## Skills and Concepts Practiced
+
+- Python fundamentals and basic input/output
+- Conditional statements and loops
+- Lists and dictionaries
+- Functions and file handling
+- Basic GUI development with Tkinter
+- Using external libraries such as Pillow
+- Working with Python's built-in modules
+
+## Repository Structure
+
+```text
+python-beginner-projects/
+├── README.md
+├── Text-Editor/
+│   └── Project1_Text_editor.py
+├── Photo-Album-Slideshow/
+│   └── Project2_Photo_Album.py
+└── Mini-Projects/
+    ├── Expense-Tracker/
+    │   └── Mini_Project-ExpenseTracker.py
+    └── Countdown-Timer/
+        └── MiniProject_CountdownTimer.py
+```
 
 ## About Me
 
-I am continuously learning Python and building hands-on projects to strengthen my development skills.
-
-More projects will be added as I continue learning.
+I am continuously learning Python and building hands-on projects to strengthen my development skills. I will keep adding more projects as I progress in my learning journey.
 
 ---
 
