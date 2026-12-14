@@ -119,6 +119,34 @@ python Mini-Projects/Countdown-Timer/MiniProject_CountdownTimer.py
 
 ---
 
+### 5. Smart Chatbot (Rule-Based)
+
+**Folder:** `Mini-Projects/`
+
+A beginner-friendly, rule-based chatbot that greets the user according to the current time and responds to a small set of predefined questions using keyword matching.
+
+**Features**
+- Ask the user for their name and display a time-based greeting.
+- Respond to predefined phrases such as "hello", "how are you?", "who are you?", and "motivate me".
+- Match user input without case sensitivity.
+- Display a fallback response when a question is not recognised.
+- Exit the conversation when the user types "bye".
+
+**Concepts and modules practiced:** Python functions, dictionaries, loops, conditionals, string methods, `datetime`, and `time`.
+
+**Run**
+```bash
+python Mini-Projects/Project_Smartchatbot.py
+```
+
+**Note:** This is a rule-based chatbot that uses predefined responses and keyword matching. It does not use a machine-learning model or an external AI API.
+
+**Screenshot**
+
+![Smart Chatbot screenshot](Screenshots/Smartchatbot_ss.png)
+
+---
+
 ## Skills and Concepts Practiced
 
 - Python fundamentals and basic input/output
@@ -127,7 +155,8 @@ python Mini-Projects/Countdown-Timer/MiniProject_CountdownTimer.py
 - Functions and file handling
 - Basic GUI development with Tkinter
 - Using external libraries such as Pillow
-- Working with Python's built-in modules
+- String handling and keyword matching for a rule-based chatbot
+- Working with Python's built-in modules, including `datetime` and `time`
 
 ## Repository Structure
 
