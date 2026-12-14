@@ -147,6 +147,32 @@ python Mini-Projects/Project_Smartchatbot.py
 
 ---
 
+### 6. Digital Clock
+
+**Folder:** `Mini-Projects/Digital-Clock/`
+
+A simple graphical digital clock built with Python's Tkinter library. It displays the current time, date, and day of the week, refreshing every second.
+
+**Features**
+- Display the current time, date, and weekday.
+- Refresh the displayed information every second.
+- Use a black background with bright green text.
+
+**Technologies and concepts:** Python, Tkinter, `time` module, `strftime()`, GUI labels, and Tkinter's `after()` method.
+
+**Run**
+```bash
+python Mini-Projects/Digital-Clock/Project3_DigitalClock.py
+```
+
+**Screenshot**
+
+![Digital Clock screenshot](Screenshots/Digital_Clock_SS.png)
+
+**Note:** The clock uses the `ds-digital` font family. If that font is not installed on your computer, Tkinter may display a fallback font.
+
+---
+
 ## Skills and Concepts Practiced
 
 - Python fundamentals and basic input/output
@@ -154,6 +180,7 @@ python Mini-Projects/Project_Smartchatbot.py
 - Lists and dictionaries
 - Functions and file handling
 - Basic GUI development with Tkinter
+- Updating a GUI at regular intervals using Tkinter's `after()` method
 - Using external libraries such as Pillow
 - String handling and keyword matching for a rule-based chatbot
 - Working with Python's built-in modules, including `datetime` and `time`
