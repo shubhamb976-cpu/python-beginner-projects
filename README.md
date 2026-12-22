@@ -195,6 +195,10 @@ A beginner-friendly, menu-driven ATM simulation built with Python. It demonstrat
 python ATM_Machine_Project.py
 ```
 
+**Screenshot**
+
+![ATM Machine screenshot](Screenshots/ATM_Machine_SS.png)
+
 **Important notes and limitations**
 - This is an educational console simulation, not a real banking or ATM application.
 - The sample PINs, account balances, and ATM cash amount are hard-coded for practice. Do not use real PINs or financial information.
@@ -224,22 +228,29 @@ python ATM_Machine_Project.py
 ```text
 python-beginner-projects/
 ├── README.md
+├── ATM_Machine_Project.py
 ├── Text-Editor/
 │   └── Project1_Text_editor.py
 ├── Photo-Album-Slideshow/
 │   └── Project2_Photo_Album.py
 ├── Screenshots/
-│   ├── text_editor_ss.png
-│   ├── photo_album_ss1.png
-│   ├── photo_album_ss2.png
+│   ├── ATM_Machine_SS.png
+│   ├── Digital_Clock_SS.png
+│   ├── Smartchatbot_ss.png
+│   ├── countdowntimer_project_ss.png
 │   ├── expense_tracker_ss1.png
 │   ├── expense_tracker_ss2.png
-│   └── countdowntimer_project_ss.png
+│   ├── photo_album_ss1.png
+│   ├── photo_album_ss2.png
+│   └── text_editor_ss.png
 └── Mini-Projects/
+    ├── Countdown-Timer/
+    │   └── MiniProject_CountdownTimer.py
+    ├── Digital-Clock/
+    │   └── Project3_DigitalClock.py
     ├── Expense-Tracker/
     │   └── Mini_Project-ExpenseTracker.py
-    └── Countdown-Timer/
-        └── MiniProject_CountdownTimer.py
+    └── Project_Smartchatbot.py
 ```
 
 ## About Me
