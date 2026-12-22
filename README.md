@@ -173,6 +173,39 @@ python Mini-Projects/Digital-Clock/Project3_DigitalClock.py
 
 ---
 
+### 7. ATM Machine Simulation
+
+**File:** `ATM_Machine_Project.py`
+
+A beginner-friendly, menu-driven ATM simulation built with Python. It demonstrates basic account authentication, balance enquiry, cash withdrawal, and validation using predefined sample data.
+
+**Features**
+- Verify a user's PIN with a maximum of three attempts.
+- Display an ATM menu with withdrawal, balance enquiry, and exit options.
+- Check whether the ATM has sufficient cash before processing a withdrawal.
+- Check whether the account has sufficient balance.
+- Accept withdrawals only in multiples of 100.
+- Update the account balance and ATM cash after a successful withdrawal.
+- Display a message after three unsuccessful PIN attempts.
+
+**Concepts practiced:** Dictionaries, `while` loops, nested loops, `if/elif/else` conditions, user input, comparisons, arithmetic operations, and state updates.
+
+**Run**
+```bash
+python ATM_Machine_Project.py
+```
+
+**Important notes and limitations**
+- This is an educational console simulation, not a real banking or ATM application.
+- The sample PINs, account balances, and ATM cash amount are hard-coded for practice. Do not use real PINs or financial information.
+- Account balances and ATM cash are stored in memory and reset to their initial values when the program restarts.
+- The current version expects numeric input; non-numeric input may raise a `ValueError`.
+- PINs are stored as plain values in the source code; this is not secure authentication.
+
+**Possible future improvements:** Add input validation, separate functions for each operation, transaction history, and file/database storage.
+
+---
+
 ## Skills and Concepts Practiced
 
 - Python fundamentals and basic input/output
@@ -183,6 +216,7 @@ python Mini-Projects/Digital-Clock/Project3_DigitalClock.py
 - Updating a GUI at regular intervals using Tkinter's `after()` method
 - Using external libraries such as Pillow
 - String handling and keyword matching for a rule-based chatbot
+- Dictionaries, nested loops, conditional validation, and balance updates in an ATM simulation
 - Working with Python's built-in modules, including `datetime` and `time`
 
 ## Repository Structure
