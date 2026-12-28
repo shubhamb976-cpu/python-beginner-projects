@@ -214,15 +214,17 @@ python ATM_Machine_Project.py
 
 **Folder:** `Mini-Projects/Basic-Python-Programs/`
 
-A collection of beginner-level exercises covering two ways to swap numbers without a third variable and a loop-based number-reversal program.
+A collection of beginner-level exercises covering number swapping and number reversal.
 
 **Programs included:**
-- `Swapping_Numbers.py` — demonstrates multiple assignment (tuple unpacking) and an addition/subtraction approach in the same file.
+- `Swapping_Numbers.py` — demonstrates two ways to swap numbers without a third variable: multiple assignment (tuple unpacking) and addition/subtraction.
+- `Swapping_numbers_project.py` — swaps two numbers using a third temporary variable.
 - `Reverse_Number.py` — reverses a positive integer using a `while` loop, modulo (`%`), and floor division (`//`).
 
 **Run**
 ```bash
 python Mini-Projects/Basic-Python-Programs/Swapping_Numbers.py
+python Mini-Projects/Basic-Python-Programs/Swapping_numbers_project.py
 python Mini-Projects/Basic-Python-Programs/Reverse_Number.py
 ```
 
@@ -241,7 +243,7 @@ python Mini-Projects/Basic-Python-Programs/Reverse_Number.py
 - Using external libraries such as Pillow
 - String handling and keyword matching for a rule-based chatbot
 - Dictionaries, nested loops, conditional validation, and balance updates in an ATM simulation
-- Multiple assignment, arithmetic swapping, modulo, and floor division in basic Python exercises
+- Swapping numbers with and without a third variable; multiple assignment, arithmetic swapping, modulo, and floor division in basic Python exercises
 - Working with Python's built-in modules, including `datetime` and `time`
 
 ## Repository Structure
@@ -269,6 +271,11 @@ python-beginner-projects/
     │   └── MiniProject_CountdownTimer.py
     ├── Digital-Clock/
     │   └── Project3_DigitalClock.py
+    ├── Basic-Python-Programs/
+    │   ├── README.md
+    │   ├── Reverse_Number.py
+    │   ├── Swapping_Numbers.py
+    │   └── Swapping_numbers_project.py
     ├── Expense-Tracker/
     │   └── Mini_Project-ExpenseTracker.py
     └── Project_Smartchatbot.py
