@@ -228,6 +228,20 @@ python Mini-Projects/Basic-Python-Programs/Swapping_numbers_project.py
 python Mini-Projects/Basic-Python-Programs/Reverse_Number.py
 ```
 
+**Output screenshots**
+
+**Swapping without a third variable — Method 1**
+![Swapping numbers method 1](Screenshots/Swapping_numberwithout3rdvariable_1stmethod_SS.png)
+
+**Swapping without a third variable — Method 2**
+![Swapping numbers method 2](Screenshots/Swapping_numberwithout3rdvariable_2ndmethod_SS.png)
+
+**Swapping using a third variable**
+![Swapping numbers using a third variable](Screenshots/swapping_numbers_SS.png)
+
+**Reverse number**
+![Reverse number output](Screenshots/reverse_number_SS.png)
+
 **Details:** See the [Basic Python Programs README](Mini-Projects/Basic-Python-Programs/README.md) for explanations and current limitations.
 
 ---
@@ -260,6 +274,10 @@ python-beginner-projects/
 │   ├── ATM_Machine_SS.png
 │   ├── Digital_Clock_SS.png
 │   ├── Smartchatbot_ss.png
+│   ├── Swapping_numberwithout3rdvariable_1stmethod_SS.png
+│   ├── Swapping_numberwithout3rdvariable_2ndmethod_SS.png
+│   ├── reverse_number_SS.png
+│   ├── swapping_numbers_SS.png
 │   ├── countdowntimer_project_ss.png
 │   ├── expense_tracker_ss1.png
 │   ├── expense_tracker_ss2.png
