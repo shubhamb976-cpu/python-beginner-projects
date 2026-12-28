@@ -57,6 +57,26 @@ python Mini-Projects/Basic-Python-Programs/Reverse_Number.py
 
 **Current limitation:** The supplied implementation is designed for positive integers. A negative input is not handled as a negative number, and leading zeroes in the reversed result are not retained because the result is an integer.
 
+
+
+## 3. Swapping Numbers Using a Third Variable
+
+**File:** `Swapping_numbers_project.py`
+
+This program asks the user to enter two integers and swaps their values using a third temporary variable.
+
+### Logic
+1. Store the value of `num1` in `num3`.
+2. Assign the value of `num2` to `num1`.
+3. Assign the saved value in `num3` to `num2`.
+
+**Concepts practiced:** user input, integer conversion, variables, temporary variables, assignment statements, and output.
+
+**Run:**
+```bash
+python Mini-Projects/Basic-Python-Programs/Swapping_numbers_project.py
+```
+
 ## Folder Structure
 
 ```text
