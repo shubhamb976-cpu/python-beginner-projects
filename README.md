@@ -210,6 +210,26 @@ python ATM_Machine_Project.py
 
 ---
 
+### 8. Basic Python Programs
+
+**Folder:** `Mini-Projects/Basic-Python-Programs/`
+
+A collection of beginner-level exercises covering two ways to swap numbers without a third variable and a loop-based number-reversal program.
+
+**Programs included:**
+- `Swapping_Numbers.py` — demonstrates multiple assignment (tuple unpacking) and an addition/subtraction approach in the same file.
+- `Reverse_Number.py` — reverses a positive integer using a `while` loop, modulo (`%`), and floor division (`//`).
+
+**Run**
+```bash
+python Mini-Projects/Basic-Python-Programs/Swapping_Numbers.py
+python Mini-Projects/Basic-Python-Programs/Reverse_Number.py
+```
+
+**Details:** See the [Basic Python Programs README](Mini-Projects/Basic-Python-Programs/README.md) for explanations and current limitations.
+
+---
+
 ## Skills and Concepts Practiced
 
 - Python fundamentals and basic input/output
@@ -221,6 +241,7 @@ python ATM_Machine_Project.py
 - Using external libraries such as Pillow
 - String handling and keyword matching for a rule-based chatbot
 - Dictionaries, nested loops, conditional validation, and balance updates in an ATM simulation
+- Multiple assignment, arithmetic swapping, modulo, and floor division in basic Python exercises
 - Working with Python's built-in modules, including `datetime` and `time`
 
 ## Repository Structure
